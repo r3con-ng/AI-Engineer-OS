@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-labelledby="title desc">
+  <title id="title">AI Engineer OS</title><desc id="desc">Learn. Build. Prove.</desc>
+  <rect width="1280" height="320" rx="24" fill="#0b1424"/>
+  <path d="M0 265H1280 M0 280H1280 M0 295H1280" stroke="#1b324a" fill="none"/>
+  <g transform="translate(70 70)" fill="none" stroke="#53e0c3" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+    <rect width="176" height="176" rx="36" stroke="#214b56" fill="#102637"/>
+    <path d="M40 116 72 56 104 116 M51 95h42 M122 55v61"/>
+    <circle cx="139" cy="136" r="6" fill="#53e0c3" stroke="none"/>
+  </g>
+  <text x="300" y="142" font-family="system-ui, sans-serif" font-size="70" font-weight="700" fill="#f3f7fb">AI Engineer OS</text>
+  <text x="305" y="194" font-family="system-ui,sans-serif" font-size="27" fill="#53e0c3">LEARN. BUILD. PROVE.</text>
+  <text x="305" y="236" font-family="system-ui,sans-serif" font-size="23" fill="#b3c6d9">A portable, adaptive path to applied AI engineering</text>
+</svg>

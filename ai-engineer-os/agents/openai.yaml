@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI Engineer OS"
+  short_description: "Adaptive applied AI engineering mentor"
+  default_prompt: "Start AI Engineer OS and guide me through onboarding."

@@ -1,0 +1,23 @@
+name: Validate release package
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+      - name: Check package
+        run: python3 scripts/validate.py
+      - name: Test deterministic helpers
+        run: python3 -m unittest discover -s tests -v
+      - name: Verify reproducible package
+        run: |
+          python3 scripts/package.py
+          git diff --exit-code

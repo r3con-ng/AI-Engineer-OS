@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "profile": {
+    "goal": null,
+    "language": null,
+    "timezone": null,
+    "weekly_hours": null,
+    "budget": null,
+    "preferences": {}
+  },
+  "integrations": {},
+  "plan": {
+    "revision": 0,
+    "approved": false,
+    "phases": [],
+    "next_session": null
+  },
+  "competencies": [],
+  "projects": [],
+  "review_queue": [],
+  "sessions": [],
+  "blockers": [],
+  "next_action": "onboarding"
+}
